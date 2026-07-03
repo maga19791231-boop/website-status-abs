@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Status - Ace Business Solutions</title>
+    <style>
+        /* 60% Background: Light Beige */
+        body {
+            background-color: #F5F5DC;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #333333;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 40px;
+            color: #222222;
+        }
+
+        /* 10% Accent: Gold */
+        .accent-text {
+            color: #B8860B; 
+        }
+
+        /* 30% Secondary: Ivory */
+        .section-card {
+            background-color: #FFFFF0;
+            border-radius: 8px;
+            padding: 24px 32px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 4px solid #B8860B; /* Solid gold accent, no gradients */
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 0;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .item-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid #EBEBEB;
+        }
+
+        .item-row:last-child {
+            border-bottom: none;
+        }
+
+        .item-name {
+            font-size: 16px;
+        }
+
+        .sub-text {
+            font-size: 14px;
+            color: #666666;
+            margin-top: 4px;
+        }
+
+        /* Status Badges */
+        .badge {
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .badge.review {
+            background-color: #FFF3CD;
+            color: #856404;
+        }
+
+        .badge.pending {
+            background-color: #F8D7DA;
+            color: #721C24;
+        }
+
+        .badge.completed {
+            background-color: #D4EDDA;
+            color: #155724;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>📊 Status of the Website <br> <span class="accent-text">Ace Business Solutions</span></h1>
+
+        <!-- HOME SECTION -->
+        <div class="section-card">
+            <h2 class="section-title">🏠 Home</h2>
+            
+            <div class="item-row">
+                <div>
+                    <div class="item-name">Our Service Ecosystem: Merchant Acquiring</div>
+                </div>
+                <span class="badge review">Is the content ok?</span>
+            </div>
+            
+            <div class="item-row">
+                <div>
+                    <div class="item-name">Our Service Ecosystem: Card & Virtual Card Issuing</div>
+                </div>
+                <span class="badge review">Is the content ok?</span>
+            </div>
+
+            <div class="item-row">
+                <div>
+                    <div class="item-name">Testimonial: "Trusted by those who scale big"</div>
+                </div>
+                <span class="badge pending">Please complete</span>
+            </div>
+        </div>
+
+        <!-- PRODUCTS AND SOLUTIONS SECTION -->
+        <div class="section-card">
+            <h2 class="section-title">📦 Products and Solutions</h2>
+            
+            <div class="item-row">
+                <div class="item-name">1. Merchant Acquiring</div>
+                <span class="badge completed">Completed</span>
+            </div>
+            
+            <div class="item-row">
+                <div class="item-name">2. Card & Virtual Card Issuing</div>
+                <span class="badge completed">Completed</span>
+            </div>
+        </div>
+
+        <!-- PARTNERS SECTION -->
+        <div class="section-card">
+            <h2 class="section-title">🤝 Partners</h2>
+            
+            <div class="item-row">
+                <div class="item-name">Partner Ecosystem Content</div>
+                <span class="badge pending">Please provide content</span>
+            </div>
+        </div>
+
+        <!-- OUR TEAM SECTION -->
+        <div class="section-card">
+            <h2 class="section-title">👥 Our Team</h2>
+            
+            <div class="item-row">
+                <div class="item-name">Team Profiles & Info</div>
+                <span class="badge completed">Completed</span>
+            </div>
+        </div>
+
+        <!-- CONTACT SECTION -->
+        <div class="section-card">
+            <h2 class="section-title">✉️ Contact</h2>
+            
+            <div class="item-row">
+                <div class="item-name">Contact Information & Forms</div>
+                <span class="badge completed">Completed</span>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
